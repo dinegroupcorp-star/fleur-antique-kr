@@ -436,8 +436,8 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
 .set__media:hover img{transform:scale(1.03)}
 .set__body{padding:clamp(26px,3.2vw,46px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;position:relative;overflow:hidden}
 .set__body::after{
-  content:"";position:absolute;right:-18px;bottom:-38px;width:210px;height:210px;
-  background:url(../img/emblem-gold.png) center/contain no-repeat;opacity:.06;pointer-events:none;
+  content:"";position:absolute;right:-14px;bottom:-30px;width:186px;height:186px;
+  background:url(../img/emblem-gold.png) center/contain no-repeat;opacity:.045;pointer-events:none;
 }
 .set__body>*{position:relative;z-index:1}
 .set__title{
@@ -760,7 +760,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
   .hero__meta{font-size:10px;letter-spacing:.16em;gap:12px}
   .hero__meta-item i{font-size:18px}
   .hero__visual{max-width:100%;margin-top:6px}
-  .hero__frame{aspect-ratio:3/4}
+  .hero__frame{aspect-ratio:9/16}
   .set{grid-template-columns:1fr}
   .set__media{min-height:0;aspect-ratio:2/1}
   .set__media img{object-position:50% 50%}
@@ -772,8 +772,13 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
   body{font-size:15px}
   .hero__title{font-size:clamp(52px,15vw,74px);line-height:1.0}
   .hero__lede{font-size:14px}
-  .hero__actions{gap:22px}
-  .hero__actions .btn{flex:1;padding-inline:22px}
+  .hero__actions{flex-direction:column;align-items:stretch;gap:16px}
+  .hero__actions .btn{width:100%;padding-inline:22px}
+  .hero__actions .link-arrow{justify-content:center}
+  .hero__meta{flex-direction:column;align-items:flex-start;gap:8px}
+  .hero__meta-dot{display:none}
+  .form__hint{display:none}
+  .form__title{font-size:16px;letter-spacing:.12em}
   .cuvees{grid-template-columns:1fr;gap:44px}
   .cuvee__media{aspect-ratio:4/5}
   .form{grid-template-columns:1fr;gap:22px}
