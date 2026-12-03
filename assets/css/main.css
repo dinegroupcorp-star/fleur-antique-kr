@@ -466,8 +466,12 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
   -webkit-text-fill-color:var(--champagne);
 }
 .allocation__sub{margin:22px 0 0;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+.allocation__meta{
+  margin:34px 0 0;padding-top:18px;border-top:1px solid var(--line-soft);
+  font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:rgba(244,228,194,.55);
+}
 .allocation__info{max-width:600px}
-.allocation__count{align-self:start;position:sticky;top:120px}
+.allocation__count{align-self:center}
 
 .steps{list-style:none;margin:34px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line-soft)}
 .steps li{
