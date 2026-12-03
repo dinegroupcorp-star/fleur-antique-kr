@@ -471,7 +471,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
   font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:rgba(244,228,194,.55);
 }
 .allocation__info{max-width:600px}
-.allocation__count{align-self:center}
+.allocation__count{align-self:start;position:sticky;top:110px}
 
 .steps{list-style:none;margin:34px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line-soft)}
 .steps li{
@@ -757,7 +757,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
   .allocation__grid{grid-template-columns:1fr;gap:40px}
   .reservation__grid{grid-template-columns:1fr;gap:40px}
   .reservation__intro{position:static}
-  .allocation__count{position:static}
+  .allocation__count{position:static;align-self:stretch}
   .footer__inner{grid-template-columns:1fr 1fr;gap:36px}
 }
 
