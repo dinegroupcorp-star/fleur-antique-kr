@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dinegroupcorp-star.github.io/fleur-antique-kr/sitemap.xml
