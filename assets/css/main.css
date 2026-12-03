@@ -439,7 +439,12 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
 }
 .set__media{overflow:hidden;position:relative;min-height:320px}
 .set__media img{width:100%;height:100%;object-fit:cover;object-position:50% 42%;filter:saturate(.92)}
-.set__body{padding:clamp(28px,3.4vw,48px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.set__body{padding:clamp(28px,3.4vw,48px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;position:relative;overflow:hidden}
+.set__body::after{
+  content:"";position:absolute;right:-24px;bottom:-46px;width:240px;height:240px;
+  background:url(../img/emblem-gold.png) center/contain no-repeat;opacity:.055;pointer-events:none;
+}
+.set__body>*{position:relative;z-index:1}
 .set__title{
   font-family:var(--serif-kr);font-weight:300;font-size:clamp(22px,2.1vw,30px);
   color:var(--cream);margin:0 0 16px;line-height:1.5;
@@ -484,24 +489,38 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
 
 /* --------------------------------------------------------------- ritual */
 .ritual{
-  position:relative;min-height:clamp(420px,70vh,760px);
-  display:flex;align-items:flex-end;justify-content:center;overflow:hidden;
+  position:relative;overflow:hidden;
+  background:linear-gradient(180deg,var(--velvet) 0%, var(--ink) 100%);
+}
+.ritual::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(46% 40% at 50% 58%, rgba(212,175,55,.13), transparent 72%);
+}
+.ritual__inner{
+  position:relative;z-index:2;
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+}
+.ritual__head .eyebrow{justify-content:center}
+.ritual__head .eyebrow::before{display:none}
+.ritual__title{margin-bottom:14px}
+.ritual__sub{
+  font-family:var(--serif-kr);font-weight:200;font-size:14px;letter-spacing:.06em;
+  color:var(--muted);margin:0 0 clamp(34px,5vw,54px);
+}
+.ritual__frame{
+  position:relative;margin:0;width:min(420px,74vw);aspect-ratio:9/16;
+  overflow:hidden;background:#0d0b0a;
+}
+.ritual__frame::after{
+  content:"";position:absolute;inset:14px;border:1px solid rgba(244,228,194,.13);z-index:3;pointer-events:none;
 }
 .ritual__video,.ritual__still{
-  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%;
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
 }
-.ritual__video{z-index:1;opacity:0;transition:opacity 1.2s var(--ease)}
+.ritual__video{z-index:2;opacity:0;transition:opacity 1.2s var(--ease)}
 .ritual__video.is-playing{opacity:1}
-.ritual__overlay{
-  position:absolute;inset:0;z-index:2;
-  background:linear-gradient(180deg,rgba(10,9,8,.55) 0%,rgba(10,9,8,.15) 40%,rgba(10,9,8,.9) 100%);
-}
-.ritual__text{position:relative;z-index:3;text-align:center;padding-bottom:clamp(48px,7vw,88px)}
-.ritual__text .eyebrow{justify-content:center}
-.ritual__text .eyebrow::before{display:none}
-.ritual__title{
-  font-family:var(--serif-kr);font-weight:200;
-  font-size:clamp(30px,4.6vw,58px);letter-spacing:.08em;color:var(--cream);margin:0;
+.ritual__caption{
+  margin:26px 0 0;font-size:9.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);
 }
 
 /* ---------------------------------------------------------- reservation */
@@ -607,7 +626,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
 }
 .stepper input::-webkit-outer-spin-button,.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .stepper input:focus{outline:none}
-.stepper__unit{font-size:11px;letter-spacing:.2em;color:var(--muted);margin-left:auto;padding-right:2px}
+.stepper__unit{font-size:11px;letter-spacing:.2em;color:var(--muted);margin-left:10px;padding-right:2px}
 
 /* consent */
 .check{display:flex;gap:14px;align-items:flex-start;cursor:pointer}
@@ -753,7 +772,6 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
   .set__media img{object-position:50% 30%}
   .reservation{padding-bottom:96px}
   .footer{padding-bottom:110px}
-  .ritual{min-height:520px}
 }
 
 @media (max-width:680px){
