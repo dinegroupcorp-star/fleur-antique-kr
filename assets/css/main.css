@@ -45,6 +45,8 @@ body{
   -webkit-font-smoothing:antialiased;
   text-rendering:optimizeLegibility;
   overflow-x:hidden;
+  word-break:keep-all;
+  overflow-wrap:break-word;
 }
 
 [hidden]{display:none!important}
@@ -366,11 +368,11 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
 }
 .band__quote-kr{
   font-family:var(--serif-kr);font-weight:200;
-  font-size:clamp(13px,1.1vw,15px);line-height:2;color:rgba(244,228,194,.72);
+  font-size:clamp(13px,1.1vw,15px);line-height:2;color:rgba(244,228,194,.82);
   margin:0;
 }
 .band__place{
-  margin:44px 0 0;font-size:9.5px;letter-spacing:.36em;text-transform:uppercase;color:rgba(244,228,194,.5);
+  margin:44px 0 0;font-size:9.5px;letter-spacing:.36em;text-transform:uppercase;color:rgba(244,228,194,.62);
 }
 
 /* --------------------------------------------------------------- cuvées */
@@ -465,6 +467,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
 }
 .allocation__sub{margin:22px 0 0;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
 .allocation__info{max-width:600px}
+.allocation__count{align-self:start;position:sticky;top:120px}
 
 .steps{list-style:none;margin:34px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line-soft)}
 .steps li{
@@ -618,7 +621,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
 .stepper__btn:hover{color:var(--gold);background:rgba(212,175,55,.07)}
 .stepper input{
   width:64px;text-align:center;background:none;border:0;color:var(--cream);
-  font-family:var(--serif);font-size:19px;padding:8px 0;
+  font-family:var(--sans);font-size:16px;font-weight:400;padding:10px 0;
   -moz-appearance:textfield;
 }
 .stepper input::-webkit-outer-spin-button,.stepper input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
@@ -750,6 +753,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
   .allocation__grid{grid-template-columns:1fr;gap:40px}
   .reservation__grid{grid-template-columns:1fr;gap:40px}
   .reservation__intro{position:static}
+  .allocation__count{position:static}
   .footer__inner{grid-template-columns:1fr 1fr;gap:36px}
 }
 
