@@ -253,7 +253,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
   margin:26px 0 0;font-size:11px;letter-spacing:.1em;color:var(--muted);
 }
 
-.hero__visual{margin:0;justify-self:end;width:100%;max-width:min(440px,38vw);position:relative}
+.hero__visual{margin:0;justify-self:end;width:100%;max-width:min(440px, 36vw, calc((100svh - 200px) * 0.5625));position:relative}
 .hero__frame{
   position:relative;
   aspect-ratio:9/16;
@@ -282,12 +282,6 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
   font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--champagne);
 }
 
-.scroll-cue{
-  position:absolute;left:50%;bottom:34px;transform:translateX(-50%);z-index:2;
-  display:flex;flex-direction:column;align-items:center;gap:14px;
-  font-size:9px;letter-spacing:.4em;text-transform:uppercase;color:var(--muted);
-}
-.scroll-cue__line{width:1px;height:52px;background:linear-gradient(var(--gold),transparent);opacity:.7}
 
 /* --------------------------------------------------------------- ticker */
 .ticker{
@@ -305,7 +299,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
 
 /* -------------------------------------------------------------- section */
 .section{
-  padding:clamp(80px, 12vw, 152px) 0;
+  padding:clamp(64px, 9vw, 120px) 0;
   position:relative;
 }
 .section--velvet{background:var(--velvet)}
@@ -767,7 +761,6 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{
   .hero__meta-item i{font-size:18px}
   .hero__visual{max-width:100%;margin-top:6px}
   .hero__frame{aspect-ratio:3/4}
-  .scroll-cue{display:none}
   .set{grid-template-columns:1fr}
   .set__media{min-height:0;aspect-ratio:2/1}
   .set__media img{object-position:50% 50%}
