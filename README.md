@@ -14,7 +14,7 @@ index.html                 단일 페이지 (전체 섹션)
 assets/css/main.css        디자인 시스템 · 반응형
 assets/js/main.js          폼 검증 · Supabase RPC 접수 · 성공 화면
 assets/img/                로고·보틀·포도밭 이미지 + OG 이미지
-assets/video/              히어로/리추얼 무음 루프 (각 ~0.5MB, 데스크톱에서만 로드)
+assets/video/              리추얼(잔에 따르는 장면) 무음 루프 — 데스크톱에서만 로드, 모바일은 포스터 이미지
 supabase/schema.sql        테이블·RLS·접수 함수 (DB 재구축용)
 ```
 
@@ -54,6 +54,8 @@ Supabase → 프로젝트 `owhoo2` → Table Editor → `fleur_preorders`
 - **문의 메일**: `hoyoul@dinegroup.net` (index.html 푸터, js `CONTACT_EMAIL`)
 - **잔여 수량**: `index.html`의 `<span id="bottleCount">550</span>`
 - **이미지 교체**: `assets/img/`의 파일명을 유지한 채 덮어쓰면 됩니다.
+- **히어로 이미지**: `assets/img/hero-gold.jpg` (플뢰르 앤티크 골드 보틀과 잔). 동영상을 쓰지 않아 모바일에서도 즉시 표시됩니다.
+- **CSS/JS 캐시**: `index.html`의 `main.css?v=`, `main.js?v=` 숫자를 올리면 방문자 브라우저 캐시가 갱신됩니다.
 
 ## 배포
 
