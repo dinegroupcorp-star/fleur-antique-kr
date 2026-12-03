@@ -67,8 +67,7 @@
   }
 
   if (wideScreen && !reduceMotion && !saveData) {
-    loadVideo($('#heroVideo'), 'assets/video/gold-loop.mp4');
-    // second video is loaded when its band is close to the viewport
+    // ritual loop is loaded when its frame is close to the viewport
     var ritual = $('#pourVideo');
     if (ritual && 'IntersectionObserver' in window) {
       var vo = new IntersectionObserver(function (entries) {
